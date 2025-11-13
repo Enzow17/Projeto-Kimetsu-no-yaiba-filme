@@ -1,0 +1,136 @@
+body {
+    background-color: gray;
+}
+
+header {
+    padding: 20px;
+}
+
+header h1 {
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    background-color: #333;
+    padding: 10px;
+}
+
+main {
+    padding: 20px;
+}
+
+article {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.h1-center {
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    background-color: #333;
+    padding: 10px;
+}
+
+.pagraf-card {
+    color:white;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 10px;
+    background-color: #696969;
+    padding: 10px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.3);
+}
+    
+img {
+    width: 20%;
+    height: 20%;
+    border-radius: 10px;
+    box-shadow: 6px 6px 6px rgba(0.5, 0.5, 0.5, 0.5);
+}
+
+.video-container {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+iframe {
+  width: 1000px;
+  height: 500px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgba(0.5, 0.5, 0.5, 0.5);
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 5px;
+}
+
+nav {
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px;
+    font-size: 25px;
+    display: flex;
+    gap: 20px;
+}
+
+.pag {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.nav-item {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin-right: 30px;
+}
+
+.nav-item:hover {
+  background-color: #505050;
+}
+
+.nav-item i {
+  font-size: 20px;
+}
+
+.lupa {
+    color: white;
+    padding: 10px 20px;
+    gap: 10px;
+    border-radius: 10px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.warning {
+  background-color: red;
+  gap: 10px;
+  border-radius: 10px;
+}
+
+.warning h1 {
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+a {
+  color: white;
+}
